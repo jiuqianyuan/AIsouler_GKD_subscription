@@ -760,12 +760,15 @@ export default defineGkdApp({
             '.ui.chatting.variants.ChattingMainUI',
           ],
           matches:
-            '@RelativeLayout[clickable=true] -2 FrameLayout >2 [desc^="语音" && desc$="未播放"] + [text^="0" || text^="1" || text^="2" || text^="3" || text^="4" || text^="5" || text^="6" || text^="7" || text^="8" || text^="9"]',
+            '@RelativeLayout[clickable=true] -1 ImageView -1 FrameLayout >2 [desc^="语音" && desc$="未播放"] + [text^="0" || text^="1" || text^="2" || text^="3" || text^="4" || text^="5" || text^="6" || text^="7" || text^="8" || text^="9"]',
           snapshotUrls: [
             'https://i.gkd.li/i/18135057',
             'https://i.gkd.li/i/24989479',
           ],
-          excludeSnapshotUrls: 'https://i.gkd.li/i/18135054',
+          excludeSnapshotUrls: [
+            'https://i.gkd.li/i/18135054',
+            'https://i.gkd.li/i/36147896',
+          ],
         },
       ],
     },
